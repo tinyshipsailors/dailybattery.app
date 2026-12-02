@@ -6,6 +6,20 @@
     <description>Daily Battery changelog</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.0</title>
+      <description><![CDATA[<p><strong>What's New</strong></p><ul><li>Daily Battery now lives in the menu bar: a colored cell per block, the running block's name and its Pomodoro countdown beside it. Between blocks it counts down to the next one. Top Notch and Floating are gone</li><li>Click it for Now &amp; Next: today's battery, the block running now with its time left, and what's coming up</li><li>A short to-do list for each block, right in the panel, with keyboard shortcuts</li><li>Blocks repeat on the days you choose (Weekdays, Weekend, Every day), and any day can have its own times</li><li>A new timeline in Settings: draw, drag and resize blocks, zoom and pan, even past midnight</li><li>Plan a day as text: type "9-12 Upwork 50/10" with to-dos under it and it becomes that day's schedule. Park stray thoughts under Later</li><li>See your coding agents: while Claude Code works the battery shows it, turns orange when it needs you, and the panel shows what each agent is doing. Connect it in one click from Settings ▸ AI agents</li><li>A calmer break screen on every display; press Esc to close it</li><li>Settings follows Light and Dark mode</li><li>A tidier installer window</li></ul><p><strong>Bug Fixes</strong></p><ul><li>Your schedule stays after the day is done, and settings that can't be read are set aside instead of overwritten</li><li>Typed times read the way you mean them: "5" after 9 AM becomes 5 PM</li><li>Much lower CPU use while idle (about 1% instead of 7%)</li></ul>]]></description>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Wed, 02 Dec 2026 07:41:21 +0000</pubDate>
+      <enclosure
+        url="https://github.com/tinyshipsailors/dailybattery.app/releases/download/v2.0.0/DailyBattery-2.0.0.dmg"
+        sparkle:edSignature="JBEi/hdwiXmISniEIGRRbNkzR9VEH/jJ1BJkeb9mgb3CwlYl4fk4UiuuO456xQck//lWYsz0kgaCJi3H8e7cAA=="
+        length="6584961"
+        type="application/octet-stream"
+      />
+    </item>
+    <item>
       <title>Version 1.8.0</title>
       <description><![CDATA[<p><strong>What's New</strong></p><ul><li>First public release of Daily Battery: your day shown as a battery, draining block by block so you always see how much of it is left</li><li>Three ways to show it: a pill under the notch (Top Notch), in the menu bar, or a floating bar on your desktop</li><li>Plan your day with named, color-coded time blocks; overlapping blocks are caught before you save them</li><li>Built-in Pomodoro for each block, with a full-screen break reminder when it's time to rest</li><li>Double-click the battery to hide it for a while, and turn on Launch at Login so it's there every morning</li><li>Updates now arrive automatically, or check any time from Check for Updates… in the menu bar menu or the About window</li><li>Runs on macOS 14 Sonoma and later</li></ul>]]></description>
       <sparkle:version>1</sparkle:version>
